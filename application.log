@@ -1,0 +1,88 @@
+2026-09-17T21:49:27.860+05:30  INFO 1669 --- [voshify] [restartedMain] com.voshify.VoshifyApplication           : Starting VoshifyApplication using Java 21.0.10 with PID 1669 (/Users/nachiketatikar/Desktop/voshify/target/classes started by nachiketatikar in /Users/nachiketatikar/Desktop/voshify)
+2026-09-17T21:49:27.861+05:30  INFO 1669 --- [voshify] [restartedMain] com.voshify.VoshifyApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-09-17T21:49:27.876+05:30  INFO 1669 --- [voshify] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-09-17T21:49:27.876+05:30  INFO 1669 --- [voshify] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-09-17T21:49:28.102+05:30  INFO 1669 --- [voshify] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-17T21:49:28.131+05:30  INFO 1669 --- [voshify] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 26 ms. Found 8 JPA repository interfaces.
+2026-09-17T21:49:28.327+05:30  INFO 1669 --- [voshify] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-09-17T21:49:28.334+05:30  INFO 1669 --- [voshify] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-17T21:49:28.334+05:30  INFO 1669 --- [voshify] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-09-17T21:49:28.347+05:30  INFO 1669 --- [voshify] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 471 ms
+2026-09-17T21:49:28.427+05:30  INFO 1669 --- [voshify] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-09-17T21:49:28.498+05:30  INFO 1669 --- [voshify] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@122c33ae
+2026-09-17T21:49:28.499+05:30  INFO 1669 --- [voshify] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-09-17T21:49:28.514+05:30  INFO 1669 --- [voshify] [restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5433/loundry (PostgreSQL 16.15)
+2026-09-17T21:49:28.559+05:30  INFO 1669 --- [voshify] [restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 5 migrations (execution time 00:00.015s)
+2026-09-17T21:49:28.577+05:30  INFO 1669 --- [voshify] [restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 5
+2026-09-17T21:49:28.578+05:30  INFO 1669 --- [voshify] [restartedMain] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-09-17T21:49:28.620+05:30  INFO 1669 --- [voshify] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-09-17T21:49:28.648+05:30  INFO 1669 --- [voshify] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-09-17T21:49:28.792+05:30  INFO 1669 --- [voshify] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-17T21:49:28.833+05:30  INFO 1669 --- [voshify] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5433/loundry]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.15
+	Default catalog/schema: loundry/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-09-17T21:49:29.219+05:30  INFO 1669 --- [voshify] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-17T21:49:29.258+05:30  INFO 1669 --- [voshify] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-17T21:49:29.284+05:30  INFO 1669 --- [voshify] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-09-17T21:49:29.395+05:30  WARN 1669 --- [voshify] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-17T21:49:29.532+05:30  INFO 1669 --- [voshify] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2026-09-17T21:49:29.548+05:30  INFO 1669 --- [voshify] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-09-17T21:49:29.550+05:30  INFO 1669 --- [voshify] [restartedMain] com.voshify.VoshifyApplication           : Started VoshifyApplication in 1.876 seconds (process running for 2.081)
+2026-09-17T21:50:19.245+05:30  INFO 1669 --- [voshify] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-09-17T21:50:19.250+05:30  INFO 1669 --- [voshify] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-09-17T21:50:19.252+05:30  INFO 1669 --- [voshify] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-09-17T21:50:19.254+05:30  INFO 1669 --- [voshify] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-09-17T21:50:19.255+05:30  INFO 1669 --- [voshify] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-09-17T21:50:20.189+05:30  INFO 1706 --- [voshify] [restartedMain] com.voshify.VoshifyApplication           : Starting VoshifyApplication using Java 21.0.10 with PID 1706 (/Users/nachiketatikar/Desktop/voshify/target/classes started by nachiketatikar in /Users/nachiketatikar/Desktop/voshify)
+2026-09-17T21:50:20.190+05:30  INFO 1706 --- [voshify] [restartedMain] com.voshify.VoshifyApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-09-17T21:50:20.206+05:30  INFO 1706 --- [voshify] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-09-17T21:50:20.206+05:30  INFO 1706 --- [voshify] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-09-17T21:50:20.429+05:30  INFO 1706 --- [voshify] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-17T21:50:20.457+05:30  INFO 1706 --- [voshify] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 24 ms. Found 8 JPA repository interfaces.
+2026-09-17T21:50:20.647+05:30  INFO 1706 --- [voshify] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-09-17T21:50:20.653+05:30  INFO 1706 --- [voshify] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-17T21:50:20.653+05:30  INFO 1706 --- [voshify] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-09-17T21:50:20.665+05:30  INFO 1706 --- [voshify] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 459 ms
+2026-09-17T21:50:20.743+05:30  INFO 1706 --- [voshify] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-09-17T21:50:20.793+05:30  INFO 1706 --- [voshify] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@47d3bd14
+2026-09-17T21:50:20.794+05:30  INFO 1706 --- [voshify] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-09-17T21:50:20.800+05:30  INFO 1706 --- [voshify] [restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5433/loundry (PostgreSQL 16.15)
+2026-09-17T21:50:20.821+05:30  INFO 1706 --- [voshify] [restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 5 migrations (execution time 00:00.008s)
+2026-09-17T21:50:20.838+05:30  INFO 1706 --- [voshify] [restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 5
+2026-09-17T21:50:20.839+05:30  INFO 1706 --- [voshify] [restartedMain] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-09-17T21:50:20.875+05:30  INFO 1706 --- [voshify] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-09-17T21:50:20.895+05:30  INFO 1706 --- [voshify] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-09-17T21:50:21.027+05:30  INFO 1706 --- [voshify] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-17T21:50:21.054+05:30  INFO 1706 --- [voshify] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5433/loundry]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.15
+	Default catalog/schema: loundry/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-09-17T21:50:21.418+05:30  INFO 1706 --- [voshify] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-17T21:50:21.440+05:30  INFO 1706 --- [voshify] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-17T21:50:21.464+05:30  INFO 1706 --- [voshify] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-09-17T21:50:21.582+05:30  WARN 1706 --- [voshify] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-17T21:50:21.708+05:30  INFO 1706 --- [voshify] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2026-09-17T21:50:21.727+05:30  INFO 1706 --- [voshify] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-09-17T21:50:21.729+05:30  INFO 1706 --- [voshify] [restartedMain] com.voshify.VoshifyApplication           : Started VoshifyApplication in 1.698 seconds (process running for 1.887)
+2026-09-17T22:07:10.099+05:30  INFO 1706 --- [voshify] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-09-17T22:07:10.104+05:30  INFO 1706 --- [voshify] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-09-17T22:07:10.108+05:30  INFO 1706 --- [voshify] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-09-17T22:07:10.111+05:30  INFO 1706 --- [voshify] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-09-17T22:07:10.113+05:30  INFO 1706 --- [voshify] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
