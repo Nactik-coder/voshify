@@ -1,11 +1,11 @@
 package com.voshify.ordering.application;
 
-import java.util.Set;
+import java.util.UUID;
 
 public record OrderItemInfo(
-        Long id,
-        Set<Long> orderIds,
-        Long serviceId,
+        UUID id,
+        UUID orderId,
+        UUID serviceId,
         Integer quantity,
         Float price,
         String specialInstructions

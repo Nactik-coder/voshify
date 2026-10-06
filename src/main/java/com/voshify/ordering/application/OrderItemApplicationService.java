@@ -1,5 +1,7 @@
 package com.voshify.ordering.application;
 
+import java.util.UUID;
+
 public interface OrderItemApplicationService {
-    OrderItemInfo getOrderItem(Long orderItemId);
+    OrderItemInfo getOrderItem(UUID orderItemId);
 }

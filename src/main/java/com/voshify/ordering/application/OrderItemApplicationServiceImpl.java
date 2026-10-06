@@ -1,13 +1,11 @@
 package com.voshify.ordering.application;
 
-import com.voshify.ordering.database.posgress.entity.Order;
 import com.voshify.ordering.database.posgress.entity.OrderItem;
 import com.voshify.ordering.database.posgress.repository.OrderItemRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
-import java.util.Set;
-import java.util.stream.Collectors;
+import java.util.UUID;
 
 @Service
 @RequiredArgsConstructor
@@ -15,16 +13,15 @@ public class OrderItemApplicationServiceImpl implements OrderItemApplicationServ
     private final OrderItemRepository orderItemRepository;
 
     @Override
-    public OrderItemInfo getOrderItem(Long orderItemId) {
+    public OrderItemInfo getOrderItem(UUID orderItemId) {
         OrderItem item = orderItemRepository.findById(orderItemId)
                 .orElseThrow(() -> new RuntimeException("Order item not found with id: " + orderItemId));
 
-        Set<Long> orderIds = item.getOrder() == null ? Set.of()
-                : item.getOrder().stream().map(Order::getId).collect(Collectors.toSet());
+        UUID orderId = item.getOrder() == null ? null : item.getOrder().getId();
 
         return new OrderItemInfo(
                 item.getId(),
-                orderIds,
+                orderId,
                 item.getServiceId(),
                 item.getQuantity(),
                 item.getPrice(),
